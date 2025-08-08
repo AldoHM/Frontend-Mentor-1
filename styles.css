@@ -1,0 +1,126 @@
+/* declarar variables */
+:root {
+    --Green-700: hsl(158, 42%, 18%);
+    --Green-500: hsl(158, 36%, 37%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+    --Grey: hsl(228, 12%, 48%);
+    --Black: hsl(212, 21%, 14%);
+}
+
+html {
+    font-size: 62.5%;
+  }
+
+body{
+    background-color: var(--Cream);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.container {
+    max-width: 50rem;
+    display: flex;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.contenido__titulo{
+    letter-spacing: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--Grey);
+    margin-top: 1rem;
+}
+
+h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--Black);
+    margin-top: 1rem;
+}
+
+
+
+.contenido{
+    background-color: var(--White);
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.imagen-mobile {
+    display: none;
+}
+
+.imagen{
+    width: 300px;
+    height: 450px;
+    max-inline-size: 100%;
+    block-size: auto;
+}
+
+.precios{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.precio_descuento {
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--Green-500);
+}
+
+.precio_original {
+    text-align: center  ;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--Grey);
+    text-decoration: line-through;
+}
+
+.contenido__texto {
+    color: var(--Grey);
+    font-size: 14px;
+}
+
+.contenido__btn {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    display: flex;
+    text-align: center;
+    padding: .5rem;
+    color: var(--White);
+    background-color: var(--Green-500);
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-cart {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-right: .5rem;
+}
+
+@media (max-width: 768px) {
+    .imagen { display: none; }
+    .imagen-mobile { display: block; }
+    
+    .container{
+        flex-direction: column;
+    }
+
+    .imagen-mobile{
+        width: 100%;
+        height: auto;
+        max-inline-size: 100%;
+        object-fit: contain;
+    }
+}
